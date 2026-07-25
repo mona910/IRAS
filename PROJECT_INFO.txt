@@ -1,0 +1,5 @@
+IRAS Jawa Timur Dashboard
+Mahasiswa: Syifa Nabila Motumona (24611064)
+Program Studi: Statistika, Universitas Islam Indonesia
+Model akhir: AdaBoost
+Periode data: 2021–2025

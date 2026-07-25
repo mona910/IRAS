@@ -1,0 +1,15 @@
+{
+    "fitur_cluster": [
+        "log_kepadatan_penduduk",
+        "rata_rata_lama_sekolah",
+        "tingkat_pengangguran_terbuka",
+        "log_pdrb_per_kapita",
+        "persentase_keluhan_kesehatan",
+        "rasio_puskesmas_100rb"
+    ],
+    "tahun_cluster": 2025,
+    "k_optimal_kmeans": 2,
+    "k_optimal_hierarchical": 2,
+    "metode_terpilih": "Hierarchical",
+    "jumlah_cluster_terpilih": 2
+}
